@@ -1,0 +1,24 @@
+# Mémoire du projet vidéo. Mise à jour à chaque étape.
+titre: ""
+sujet: ""
+public: ""            # qui regarde, précisément
+langue: fr
+format: vertical      # vertical (1080x1920) ou horizontal (1920x1080)
+duree_cible_s: 60
+mode: local           # local, hybride ou complet
+promesse: ""          # une phrase
+action_attendue: ""
+voix:
+  moteur: ""
+  proprietaire: ""
+  accord: ""          # oui / non
+  date: ""
+sources: []           # voir skill script-explainer-fr
+etapes:
+  brief: a_faire
+  script: a_faire
+  plan_de_plans: a_faire
+  voix: a_faire
+  montage: a_faire
+  sous_titres_et_controle: a_faire
+  export: a_faire
